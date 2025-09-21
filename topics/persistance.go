@@ -9,5 +9,6 @@ func FileOpener() {
 	if err != nil {
 		return
 	}
+	file.Write([]byte("Hello, World!"))
 	defer file.Close()
 }
